@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+# Privacy policy — reachable but not indexed
+Disallow: /privacy.html
+
 Sitemap: https://yugakhan.github.io/muyu/sitemap.xml
